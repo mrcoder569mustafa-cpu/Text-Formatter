@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Formatter</title>
+    <link rel="stylesheet" href="style.css" />
+    
+  </head>
+  <body>
+    <div class="container">
+      <!-- Input -->
+      <div class="input-container">
+        <h2>Type In Your Words</h2>
+        <input type="text" id="input-field" placeholder="Type Your Text Here" />
+      </div>
+
+      <!-- Font Size Controls -->
+      <div class="font-control">
+        <label>Font Size:</label>
+        <input type="number" id="fontSizeInput" value="16" min="8" max="100" />
+        <input type="range" id="fontSizeSlider" value="16" min="8" max="100" />
+      </div>
+ <!-- Color Controls -->
+      <div class="color-control">
+        <label>Color Picker</label>
+        <input type="color" id="textColorPicker" value="#00000"  />
+       
+      </div>
+
+      <!-- Background Changer -->
+      <div class="background-changer">
+        <label>Background Color:</label>
+        <input type="background" id="bgColorPicker" value="#ccef"  />
+       
+      </div>
+
+
+
+
+
+
+      <!-- Text Action Buttons -->
+      <div class="btns-container">
+        <button class="btn uppercase">ABC</button>
+        <button class="btn lowercase">abc</button>
+        <button class="btn capitalize">Abc</button>
+        <button class="btn bold">B</button>
+        <button class="btn italic">/</button>
+        <button class="btn underline">ABC</button>
+      </div>
+
+      <!-- Output -->
+      <p id="output-field">Output</p>
+    </div>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+  </body>
+</html>

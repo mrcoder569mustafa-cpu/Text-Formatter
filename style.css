@@ -1,0 +1,129 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  text-align: center;
+  background-color: #ccef;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.container {
+  padding: 3rem;
+  background: black;
+  border-radius: 15px;
+  width: 700px;
+  max-width: 90%;
+}
+
+.container h2 {
+  color: #fff;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.input-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  outline: none;
+  border-radius: 5px;
+  border: none;
+}
+
+.font-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.font-control input[type="number"],
+.font-control input[type="range"] {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+.btns-container {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: rgb(17, 4, 73);
+  color: #fff;
+  border: none;
+  margin: 5px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+#output-field {
+  width: 100%;
+  min-height: 80px;
+  background: #ccef;
+  color: #000;
+  border: 1px solid #555;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  padding: 10px;
+  font-size: 16px; /* default font size */
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.lowercase {
+  text-transform: lowercase;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+.bold {
+  font-weight: 900;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.underline {
+  text-decoration: underline;
+}
+.color-control{
+  color: #e9dfdf;
+  display: flex;
+  position:inherit;
+  justify-content: right;
+  margin-bottom: 300px;
+}
+.background-changer{
+  color: #e9dfdf;
+  font-size: bold;
+  display: flex;
+  justify-content: left;
+  margin-bottom: 200px;
+}
